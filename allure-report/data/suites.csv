@@ -1,0 +1,5 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","5923","should not login with invalid username only","chromium","2026-05-31","passed","2026-05-31","Negative Login Tests","login.spec.js","",""
+"","8069","should not login with invalid user","chromium","2026-05-31","passed","2026-05-31","Negative Login Tests","login.spec.js","",""
+"","5350","should login successfully","chromium","2026-05-31","passed","2026-05-31","","login.spec.js","",""
+"","4365","should not login with invalid password only","chromium","2026-05-31","passed","2026-05-31","Negative Login Tests","login.spec.js","",""
